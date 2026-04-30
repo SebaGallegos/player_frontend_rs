@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tauri App</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        background-color: #1a1a1a;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+      }
+      .container {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+      input {
+        padding: 10px;
+        width: 300px;
+        border-radius: 5px;
+        border: 1px solid #444;
+        background: #2a2a2a;
+        color: #fff;
+      }
+      button {
+        padding: 10px 15px;
+        border-radius: 5px;
+        border: none;
+        background: #4caf50;
+        color: #fff;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      button:hover {
+        background: #45a049;
+      }
+      #state {
+        color: #aaa;
+        font-size: 0.9em;
+      }
+    </style>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <h1>Player</h1>
+
+    <div class="container">
+      <input type="text" name="song-path" id="song-path" placeholder="absolute/path/to/song.mp3" />
+      <button id="btn-load">Play</button>
+    </div>
+
+    <p id="state">Waiting...</p>
+    <p id="tiempo" style="font-size: 1.5em; font-family: monospace; color: #4caf50;">00:00 / 00:00</p>
+  </body>
+</html>
